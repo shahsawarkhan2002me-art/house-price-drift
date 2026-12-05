@@ -1,0 +1,23 @@
+{
+  "baseline_mdape_first_test_quarter": 0.1714660445720455,
+  "first_quarter_error_above_baseline_plus_2pp": "2022Q1",
+  "first_quarter_input_psi_above_0.1": "2025Q4",
+  "first_quarter_price_psi_above_0.1": "2021Q1",
+  "first_quarter_price_psi_above_0.25": "2025Q1",
+  "spearman_max_input_psi_vs_static_mdape": {
+    "rho": 0.207,
+    "p": 0.3319
+  },
+  "spearman_max_input_psi_vs_next_quarter_mdape": {
+    "rho": 0.115,
+    "p": 0.6025
+  },
+  "spearman_log_price_vs_static_mdape": {
+    "rho": 0.704,
+    "p": 0.0001
+  },
+  "spearman_log_price_vs_next_quarter_mdape": {
+    "rho": 0.685,
+    "p": 0.0003
+  }
+}

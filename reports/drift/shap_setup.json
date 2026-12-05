@@ -1,0 +1,21 @@
+{
+  "sample_per_year": 70000,
+  "sample_seed": 42,
+  "train_rows_per_regime": 100000,
+  "explained_rows_per_regime": 10000,
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "lightgbm_params": {
+    "n_estimators": 471,
+    "num_leaves": 127,
+    "learning_rate": 0.05,
+    "subsample": 0.8,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.8,
+    "min_child_samples": 50
+  },
+  "lightgbm_version": "4.7.0"
+}

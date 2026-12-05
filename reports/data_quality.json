@@ -1,0 +1,979 @@
+{
+  "years": {
+    "2015": {
+      "steps": {
+        "raw": 1011782,
+        "after_drop_deleted": 1011782,
+        "after_category_a": 918957,
+        "after_drop_other_type": 918957,
+        "after_known_tenure": 918957,
+        "after_dedup": 918957,
+        "after_min_price": 918940,
+        "after_upper_price": 918029,
+        "upper_price_cutoff": 3250000.0
+      },
+      "geography": {
+        "missing_postcode": 271,
+        "postcode_not_in_onspd_or_no_coordinates": 16,
+        "matched": 917742
+      },
+      "final": 917742,
+      "checks": [
+        {
+          "check": "no address or full postcode columns",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "transaction_id is unique",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "sale dates fall inside the file year",
+          "passed": true,
+          "detail": "0 rows outside 2015"
+        },
+        {
+          "check": "price at or above minimum",
+          "passed": true,
+          "detail": "min 10,000"
+        },
+        {
+          "check": "log price is finite",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "property type is D, S, T or F",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "tenure is freehold or leasehold",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "coordinates inside England and Wales",
+          "passed": true,
+          "detail": "0 outside"
+        },
+        {
+          "check": "region present",
+          "passed": true,
+          "detail": "0 missing"
+        },
+        {
+          "check": "local authority present",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "deprivation decile within 1 to 10",
+          "passed": true,
+          "detail": "0.00% missing"
+        },
+        {
+          "check": "bank rate present",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "regime present",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "missing": {}
+    },
+    "2016": {
+      "steps": {
+        "raw": 1046656,
+        "after_drop_deleted": 1046656,
+        "after_category_a": 922625,
+        "after_drop_other_type": 922625,
+        "after_known_tenure": 922625,
+        "after_dedup": 922625,
+        "after_min_price": 922612,
+        "after_upper_price": 921700,
+        "upper_price_cutoff": 3200000.0
+      },
+      "geography": {
+        "missing_postcode": 212,
+        "postcode_not_in_onspd_or_no_coordinates": 15,
+        "matched": 921473
+      },
+      "final": 921473,
+      "checks": [
+        {
+          "check": "no address or full postcode columns",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "transaction_id is unique",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "sale dates fall inside the file year",
+          "passed": true,
+          "detail": "0 rows outside 2016"
+        },
+        {
+          "check": "price at or above minimum",
+          "passed": true,
+          "detail": "min 10,000"
+        },
+        {
+          "check": "log price is finite",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "property type is D, S, T or F",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "tenure is freehold or leasehold",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "coordinates inside England and Wales",
+          "passed": true,
+          "detail": "0 outside"
+        },
+        {
+          "check": "region present",
+          "passed": true,
+          "detail": "0 missing"
+        },
+        {
+          "check": "local authority present",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "deprivation decile within 1 to 10",
+          "passed": true,
+          "detail": "0.00% missing"
+        },
+        {
+          "check": "bank rate present",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "regime present",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "missing": {}
+    },
+    "2017": {
+      "steps": {
+        "raw": 1067647,
+        "after_drop_deleted": 1067647,
+        "after_category_a": 906886,
+        "after_drop_other_type": 906886,
+        "after_known_tenure": 906886,
+        "after_dedup": 906886,
+        "after_min_price": 906864,
+        "after_upper_price": 905961,
+        "upper_price_cutoff": 3350000.0
+      },
+      "geography": {
+        "missing_postcode": 178,
+        "postcode_not_in_onspd_or_no_coordinates": 8,
+        "matched": 905775
+      },
+      "final": 905775,
+      "checks": [
+        {
+          "check": "no address or full postcode columns",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "transaction_id is unique",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "sale dates fall inside the file year",
+          "passed": true,
+          "detail": "0 rows outside 2017"
+        },
+        {
+          "check": "price at or above minimum",
+          "passed": true,
+          "detail": "min 10,000"
+        },
+        {
+          "check": "log price is finite",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "property type is D, S, T or F",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "tenure is freehold or leasehold",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "coordinates inside England and Wales",
+          "passed": true,
+          "detail": "0 outside"
+        },
+        {
+          "check": "region present",
+          "passed": true,
+          "detail": "0 missing"
+        },
+        {
+          "check": "local authority present",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "deprivation decile within 1 to 10",
+          "passed": true,
+          "detail": "0.00% missing"
+        },
+        {
+          "check": "bank rate present",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "regime present",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "missing": {}
+    },
+    "2018": {
+      "steps": {
+        "raw": 1037666,
+        "after_drop_deleted": 1037666,
+        "after_category_a": 875564,
+        "after_drop_other_type": 875564,
+        "after_known_tenure": 875564,
+        "after_dedup": 875564,
+        "after_min_price": 875546,
+        "after_upper_price": 874671,
+        "upper_price_cutoff": 3275000.0
+      },
+      "geography": {
+        "missing_postcode": 143,
+        "postcode_not_in_onspd_or_no_coordinates": 10,
+        "matched": 874518
+      },
+      "final": 874518,
+      "checks": [
+        {
+          "check": "no address or full postcode columns",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "transaction_id is unique",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "sale dates fall inside the file year",
+          "passed": true,
+          "detail": "0 rows outside 2018"
+        },
+        {
+          "check": "price at or above minimum",
+          "passed": true,
+          "detail": "min 10,000"
+        },
+        {
+          "check": "log price is finite",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "property type is D, S, T or F",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "tenure is freehold or leasehold",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "coordinates inside England and Wales",
+          "passed": true,
+          "detail": "0 outside"
+        },
+        {
+          "check": "region present",
+          "passed": true,
+          "detail": "0 missing"
+        },
+        {
+          "check": "local authority present",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "deprivation decile within 1 to 10",
+          "passed": true,
+          "detail": "0.00% missing"
+        },
+        {
+          "check": "bank rate present",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "regime present",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "missing": {}
+    },
+    "2019": {
+      "steps": {
+        "raw": 1012236,
+        "after_drop_deleted": 1012236,
+        "after_category_a": 843019,
+        "after_drop_other_type": 843019,
+        "after_known_tenure": 843019,
+        "after_dedup": 843019,
+        "after_min_price": 842988,
+        "after_upper_price": 842149,
+        "upper_price_cutoff": 3300000.0
+      },
+      "geography": {
+        "missing_postcode": 160,
+        "postcode_not_in_onspd_or_no_coordinates": 8,
+        "matched": 841981
+      },
+      "final": 841981,
+      "checks": [
+        {
+          "check": "no address or full postcode columns",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "transaction_id is unique",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "sale dates fall inside the file year",
+          "passed": true,
+          "detail": "0 rows outside 2019"
+        },
+        {
+          "check": "price at or above minimum",
+          "passed": true,
+          "detail": "min 10,000"
+        },
+        {
+          "check": "log price is finite",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "property type is D, S, T or F",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "tenure is freehold or leasehold",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "coordinates inside England and Wales",
+          "passed": true,
+          "detail": "0 outside"
+        },
+        {
+          "check": "region present",
+          "passed": true,
+          "detail": "0 missing"
+        },
+        {
+          "check": "local authority present",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "deprivation decile within 1 to 10",
+          "passed": true,
+          "detail": "0.00% missing"
+        },
+        {
+          "check": "bank rate present",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "regime present",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "missing": {}
+    },
+    "2020": {
+      "steps": {
+        "raw": 897978,
+        "after_drop_deleted": 897978,
+        "after_category_a": 753388,
+        "after_drop_other_type": 753388,
+        "after_known_tenure": 753388,
+        "after_dedup": 753388,
+        "after_min_price": 753372,
+        "after_upper_price": 752630,
+        "upper_price_cutoff": 3750000.0
+      },
+      "geography": {
+        "missing_postcode": 146,
+        "postcode_not_in_onspd_or_no_coordinates": 3,
+        "matched": 752481
+      },
+      "final": 752481,
+      "checks": [
+        {
+          "check": "no address or full postcode columns",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "transaction_id is unique",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "sale dates fall inside the file year",
+          "passed": true,
+          "detail": "0 rows outside 2020"
+        },
+        {
+          "check": "price at or above minimum",
+          "passed": true,
+          "detail": "min 11,000"
+        },
+        {
+          "check": "log price is finite",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "property type is D, S, T or F",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "tenure is freehold or leasehold",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "coordinates inside England and Wales",
+          "passed": true,
+          "detail": "0 outside"
+        },
+        {
+          "check": "region present",
+          "passed": true,
+          "detail": "0 missing"
+        },
+        {
+          "check": "local authority present",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "deprivation decile within 1 to 10",
+          "passed": true,
+          "detail": "0.00% missing"
+        },
+        {
+          "check": "bank rate present",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "regime present",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "missing": {}
+    },
+    "2021": {
+      "steps": {
+        "raw": 1281983,
+        "after_drop_deleted": 1281983,
+        "after_category_a": 1086934,
+        "after_drop_other_type": 1086934,
+        "after_known_tenure": 1086934,
+        "after_dedup": 1086934,
+        "after_min_price": 1086916,
+        "after_upper_price": 1085836,
+        "upper_price_cutoff": 3850000.0
+      },
+      "geography": {
+        "missing_postcode": 199,
+        "postcode_not_in_onspd_or_no_coordinates": 18,
+        "matched": 1085619
+      },
+      "final": 1085619,
+      "checks": [
+        {
+          "check": "no address or full postcode columns",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "transaction_id is unique",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "sale dates fall inside the file year",
+          "passed": true,
+          "detail": "0 rows outside 2021"
+        },
+        {
+          "check": "price at or above minimum",
+          "passed": true,
+          "detail": "min 10,270"
+        },
+        {
+          "check": "log price is finite",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "property type is D, S, T or F",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "tenure is freehold or leasehold",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "coordinates inside England and Wales",
+          "passed": true,
+          "detail": "0 outside"
+        },
+        {
+          "check": "region present",
+          "passed": true,
+          "detail": "0 missing"
+        },
+        {
+          "check": "local authority present",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "deprivation decile within 1 to 10",
+          "passed": true,
+          "detail": "0.00% missing"
+        },
+        {
+          "check": "bank rate present",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "regime present",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "missing": {}
+    },
+    "2022": {
+      "steps": {
+        "raw": 1077205,
+        "after_drop_deleted": 1077205,
+        "after_category_a": 909941,
+        "after_drop_other_type": 909941,
+        "after_known_tenure": 909941,
+        "after_dedup": 909941,
+        "after_min_price": 909932,
+        "after_upper_price": 909023,
+        "upper_price_cutoff": 4375000.0
+      },
+      "geography": {
+        "missing_postcode": 82,
+        "postcode_not_in_onspd_or_no_coordinates": 4,
+        "matched": 908937
+      },
+      "final": 908937,
+      "checks": [
+        {
+          "check": "no address or full postcode columns",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "transaction_id is unique",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "sale dates fall inside the file year",
+          "passed": true,
+          "detail": "0 rows outside 2022"
+        },
+        {
+          "check": "price at or above minimum",
+          "passed": true,
+          "detail": "min 10,000"
+        },
+        {
+          "check": "log price is finite",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "property type is D, S, T or F",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "tenure is freehold or leasehold",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "coordinates inside England and Wales",
+          "passed": true,
+          "detail": "0 outside"
+        },
+        {
+          "check": "region present",
+          "passed": true,
+          "detail": "0 missing"
+        },
+        {
+          "check": "local authority present",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "deprivation decile within 1 to 10",
+          "passed": true,
+          "detail": "0.00% missing"
+        },
+        {
+          "check": "bank rate present",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "regime present",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "missing": {}
+    },
+    "2023": {
+      "steps": {
+        "raw": 861502,
+        "after_drop_deleted": 861502,
+        "after_category_a": 708315,
+        "after_drop_other_type": 708315,
+        "after_known_tenure": 708315,
+        "after_dedup": 708315,
+        "after_min_price": 708308,
+        "after_upper_price": 707600,
+        "upper_price_cutoff": 4616400.0
+      },
+      "geography": {
+        "missing_postcode": 82,
+        "postcode_not_in_onspd_or_no_coordinates": 7,
+        "matched": 707511
+      },
+      "final": 707511,
+      "checks": [
+        {
+          "check": "no address or full postcode columns",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "transaction_id is unique",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "sale dates fall inside the file year",
+          "passed": true,
+          "detail": "0 rows outside 2023"
+        },
+        {
+          "check": "price at or above minimum",
+          "passed": true,
+          "detail": "min 10,000"
+        },
+        {
+          "check": "log price is finite",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "property type is D, S, T or F",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "tenure is freehold or leasehold",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "coordinates inside England and Wales",
+          "passed": true,
+          "detail": "0 outside"
+        },
+        {
+          "check": "region present",
+          "passed": true,
+          "detail": "0 missing"
+        },
+        {
+          "check": "local authority present",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "deprivation decile within 1 to 10",
+          "passed": true,
+          "detail": "0.00% missing"
+        },
+        {
+          "check": "bank rate present",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "regime present",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "missing": {}
+    },
+    "2024": {
+      "steps": {
+        "raw": 931453,
+        "after_drop_deleted": 931453,
+        "after_category_a": 763905,
+        "after_drop_other_type": 763905,
+        "after_known_tenure": 763905,
+        "after_dedup": 763905,
+        "after_min_price": 763900,
+        "after_upper_price": 763138,
+        "upper_price_cutoff": 4200000.0
+      },
+      "geography": {
+        "missing_postcode": 164,
+        "postcode_not_in_onspd_or_no_coordinates": 4,
+        "matched": 762970
+      },
+      "final": 762970,
+      "checks": [
+        {
+          "check": "no address or full postcode columns",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "transaction_id is unique",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "sale dates fall inside the file year",
+          "passed": true,
+          "detail": "0 rows outside 2024"
+        },
+        {
+          "check": "price at or above minimum",
+          "passed": true,
+          "detail": "min 10,000"
+        },
+        {
+          "check": "log price is finite",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "property type is D, S, T or F",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "tenure is freehold or leasehold",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "coordinates inside England and Wales",
+          "passed": true,
+          "detail": "0 outside"
+        },
+        {
+          "check": "region present",
+          "passed": true,
+          "detail": "0 missing"
+        },
+        {
+          "check": "local authority present",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "deprivation decile within 1 to 10",
+          "passed": true,
+          "detail": "0.00% missing"
+        },
+        {
+          "check": "bank rate present",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "regime present",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "missing": {}
+    },
+    "2025": {
+      "steps": {
+        "raw": 974087,
+        "after_drop_deleted": 974087,
+        "after_category_a": 809461,
+        "after_drop_other_type": 809461,
+        "after_known_tenure": 809461,
+        "after_dedup": 809461,
+        "after_min_price": 809453,
+        "after_upper_price": 808661,
+        "upper_price_cutoff": 3850000.0
+      },
+      "geography": {
+        "missing_postcode": 202,
+        "postcode_not_in_onspd_or_no_coordinates": 6,
+        "matched": 808453
+      },
+      "final": 808453,
+      "checks": [
+        {
+          "check": "no address or full postcode columns",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "transaction_id is unique",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "sale dates fall inside the file year",
+          "passed": true,
+          "detail": "0 rows outside 2025"
+        },
+        {
+          "check": "price at or above minimum",
+          "passed": true,
+          "detail": "min 10,000"
+        },
+        {
+          "check": "log price is finite",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "property type is D, S, T or F",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "tenure is freehold or leasehold",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "coordinates inside England and Wales",
+          "passed": true,
+          "detail": "0 outside"
+        },
+        {
+          "check": "region present",
+          "passed": true,
+          "detail": "0 missing"
+        },
+        {
+          "check": "local authority present",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "deprivation decile within 1 to 10",
+          "passed": true,
+          "detail": "0.00% missing"
+        },
+        {
+          "check": "bank rate present",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "regime present",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "missing": {}
+    }
+  },
+  "geography": {
+    "postcodes_england_wales": 2421527,
+    "postcodes_without_coordinates": 7728,
+    "postcodes_without_deprivation": 7728,
+    "lads_without_name": 0,
+    "lsoas_compared_with_onspd_rank": 34753,
+    "lsoa_rank_agreement_with_onspd": 1.0
+  },
+  "bank_rate": {
+    "rows": 3237,
+    "first": "2014-01-02",
+    "last": "2026-10-22"
+  },
+  "totals": {
+    "raw": 11200195,
+    "final": 9487460,
+    "geo_match_rate": 0.9997957720816432
+  }
+}

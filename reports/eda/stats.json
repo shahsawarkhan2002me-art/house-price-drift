@@ -1,0 +1,35 @@
+{
+  "moran":{
+    "morans_i":0.8642,
+    "expected_under_null":-0.0032,
+    "p_value":0.001,
+    "k":8,
+    "areas":318
+  },
+  "skew":{
+    "price_skew":3.934,
+    "log_price_skew":0.14
+  },
+  "tail":{
+    "year":2024,
+    "standard_sales":763905,
+    "upper_cutoff":4200000.0,
+    "below_minimum":5,
+    "above_cutoff":762,
+    "min_price":1,
+    "max_price":74933000,
+    "median_below_minimum":2000.0,
+    "median_above_cutoff":5950000.0,
+    "above_cutoff_by_type":{
+      "F":271,
+      "D":232,
+      "T":193,
+      "S":66
+    },
+    "below_minimum_by_type":{
+      "F":3,
+      "T":1,
+      "D":1
+    }
+  }
+}
