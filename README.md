@@ -134,6 +134,24 @@ Details are in `reports/drift/summary.md`.
 
 The dashboard only reads `app/data/` (about 29 MB), which `python -m src.build_app_data` creates from the pipeline outputs. It holds quarterly medians with at least five sales, local authority summaries, a postcode to area lookup, the valuation model and the result tables, and never any individual sale. Screenshots are in `reports/figures/dashboard/`.
 
+### Screenshots
+
+**Price trends**
+
+![Price trends tab](reports/figures/dashboard/trends.png)
+
+**Valuation**
+
+![Valuation tab](reports/figures/dashboard/valuation.png)
+
+**Model drift**
+
+![Model drift tab](reports/figures/dashboard/drift.png)
+
+**Map**
+
+![Map tab](reports/figures/dashboard/map.png)
+
 ## Layout
 
 ```
